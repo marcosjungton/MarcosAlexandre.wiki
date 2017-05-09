@@ -1,5 +1,5 @@
 ### DESCRIÇÃO
-{descrição}
+Efetuar cadastro de turmas no sistema
 
 ### ATORES
 1. Secretaria
