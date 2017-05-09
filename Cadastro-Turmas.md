@@ -1,5 +1,3 @@
-### NOME 
-Cadastrar aluno
 ### DESCRIÇÃO
 {descrição}
 
@@ -23,10 +21,9 @@ Cadastrar aluno
 7. Sistema exibe mensagem de sucesso "Turma salva!"
 
 ### FLUXOS ALTERNATIVOS
-**(Fluxo alternativo 1)
-1. {passo 1}
-2. {passo 2}
-3. {passo 3}
+**Nome duplicado
+1. Sistema valida regra de negócio RN1
+2. 
 
 ### ESTRUTURA DE DADOS
 **TURMA
@@ -43,4 +40,6 @@ Cadastrar aluno
 
 
 ### REGRAS DE NEGÓCIO
-(RN1)(Regra de negócio 1)
+**RN1** Validar nome da turma
+- O sistema não deve permitir o cadastro de turma com um nome já existente
+**RN1** Validar nome da turma
