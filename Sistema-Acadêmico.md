@@ -44,7 +44,7 @@ Sistema Acadêmico
 1. [Ficha acadêmica](acad)
 2. [Ficha financeira](financ)
 3. [Relação de alunos por turma](aluno_turma)
-4. [Extrato financeiro] (extrato)
+4. [Extrato financeiro](extrato)
 
 
 
