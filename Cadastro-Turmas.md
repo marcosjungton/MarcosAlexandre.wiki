@@ -42,20 +42,20 @@ Efetuar cadastro de turmas no sistema
 2. 
 
 ### ESTRUTURA DE DADOS
-**TURMA
+** TURMA
 1. Aluno 
 2. Nome
 3. Turno
 4. Curso
 5. Ano letivo
 
-**Curso
+** Curso
 1. Nome
 2. 
 
 
 
 ### REGRAS DE NEGÓCIO
-**RN1** Validar nome da turma
+** RN1** Validar nome da turma
 - O sistema não deve permitir o cadastro de turma com um nome já existente
-**RN1** Validar nome da turma
+** RN1** Validar nome da turma
