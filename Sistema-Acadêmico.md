@@ -8,10 +8,10 @@ Sistema Acadêmico para cadastros
 
 ## Cadastro
 1. [Cadastro de alunos(Cadastro_aluno)]
-2. Cadastro de turmas
-3. Cadastro de disciplina
-4. Cadastro de professor
-5. Cadastro de responsável
+2. Cadastro de turmas(Cadastro_turma)
+3. Cadastro de disciplina(Cadastro_disciplina)
+4. Cadastro de professor(Cadastro_professor)
+5. Cadastro de responsável(Cadastro_responsavel)
 
 ## PRE CONDIÇÕES
 1. {pre condição 1}
