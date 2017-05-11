@@ -6,8 +6,8 @@ Sistema Acadêmico para cadastros
 2. {ator 2}
 3. {ator 3}
 
-##Cadastro
-1. Cadastro de alunos(Cadastro_aluno)
+## Cadastro
+1. {Cadastro de alunos(Cadastro_aluno)}
 2. Cadastro de turmas
 3. Cadastro de disciplina
 4. Cadastro de professor
