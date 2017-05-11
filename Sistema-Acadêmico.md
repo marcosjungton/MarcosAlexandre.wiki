@@ -38,16 +38,19 @@ Sistema Acadêmico
 8. Escolher forma de pagamento
 9. Receber mensalidade em atraso
 10. Imprimir recibo
-11. 
 
 
 ## Pagamento
 1. Efetuar baixa da mensalidade
 2. Escolher forma de pagamento
-3. Imprimir recibo
-4. 
+3. Imprimir recibo 
 
-
+## Relatórios
+# Permitir impressão dos seguintes relatórios
+1. Ficha acadêmica
+2. Ficha financeira
+3. Relação de alunos por turma
+4. Extrato financeiro 
 
 
 
