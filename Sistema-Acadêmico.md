@@ -23,7 +23,7 @@ Sistema Acadêmico
 6. [Lançar datas dos trabalhos/avaliações](lancar_datas)
 7. [Consultar notas](consultar_notas)
 8. [Acessar agenda](acessar_agenda)
-9. [Consultar extrato financeiro] (consultar_extrato)
+9. [Consultar extrato financeiro](consultar_extrato)
  
 
 ## Financeiro
@@ -36,7 +36,7 @@ Sistema Acadêmico
 7. [Efetuar baixa da mensalidade](efetuar_baixa)
 8. [Escolher forma de pagamento](forma_pagamento)
 9. [Receber mensalidade em atraso](receber_mensalidade_atraso)
-10. [Imprimir recibo](imprimir recibo)
+10. [Imprimir recibo](imprimir_recibo)
 
 
 ## Relatórios
