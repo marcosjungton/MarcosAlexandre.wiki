@@ -27,7 +27,7 @@ Sistema Acadêmico
  
 
 ## Financeiro
-1. [Manter ficha financeira] (manter_ficha_financeira)
+1. [Manter ficha financeira](manter_ficha_financeira)
 2. [Integrar banco ao sistema da empresa](intregacao)
 3. [Imprimir relatório bancário](imprimir_relatorio)
 4. [Efetuar cancelamento das mensalidades não pagas](efetuar_cancelamento)
