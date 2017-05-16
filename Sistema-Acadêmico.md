@@ -18,7 +18,7 @@ Sistema Acadêmico
 1. [Gerar mensalidade](Gerar_mensalidade)
 2. [Imprimir carnê](Imprimir_carne)
 3. [Enviar carnê por e-mail](Enviar_email)
-4. [Acesso á internet]
+4. Acesso á internet
 5. [Efetuar digitação das notas](Digitar_notas)
 6. [Lançar datas dos trabalhos/avaliações](lancar_datas)
 7. [Consultar notas](consultar_notas)
