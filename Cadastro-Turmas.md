@@ -1,21 +1,6 @@
 ### DESCRIÇÃO
 Efetuar cadastro de turmas no sistema
 
-### Acadêmico
-
-* Manter cadastro
-* Efetuar enturmação
-* Enviar por e-mail
-* Requerer mudança de turma
-* Cancelar enturmação
-* Cancelar mensalidades vinculadas
-* Efetuar nova enturmação
-* Efetuar baixa 
-* Imprimir recibo
-* Ter acesso à internet
-* Efetuar digitação de notas
-* Lançar datas
-
 
 ### ATORES
 1. Secretaria
