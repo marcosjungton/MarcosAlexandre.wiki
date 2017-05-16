@@ -40,7 +40,7 @@ Sistema Acadêmico
 
 
 ## Relatórios
-# Permitir impressão dos seguintes relatórios
+### Permitir impressão dos seguintes relatórios
 1. [Ficha acadêmica](acad)
 2. [Ficha financeira](financ)
 3. [Relação de alunos por turma](aluno_turma)
