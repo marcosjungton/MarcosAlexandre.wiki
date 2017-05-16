@@ -15,7 +15,7 @@ Efetuar cadastro de disciplina no sistema
 1. Usuário acessa o cadastro de disciplina
 2. Sistema exibe as disciplinas já cadastradas
 3. Usuário seleciona a opção "Incluir"
-4. Sistema exibe em tela os seguintes campos: NOME, PROFESSOR, DURAÇÃO, CURSO
+4. Sistema exibe em tela a Estrutura de Dados
 5. Usuário preenche todos os campos e clina em "Salvar"
 6. Sistema valida as informações de acordo com as regras: RN1
 7. Sistema exibe em tela "Disciplina cadastrada!"
@@ -28,9 +28,16 @@ Efetuar cadastro de disciplina no sistema
 
 ### ESTRUTURA DE DADOS
 
+DISCIPLINA
+  1. Nome
+  2. Tempo de duração
+  3. Curso
+  4. Ano letivo
+  5. Número de alunos limite
 PLANO DE ENSINO
-  1. 
-
+  1. Atividades por bimestre
+  2. Matérias envolvidas
+  
 ### REGRAS DE NEGÓCIO
 (RN1)(Validar Nome)
 * Sistema não deve permitir cadastro de aluno com CPF ou RG já existente
