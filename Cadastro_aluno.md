@@ -34,7 +34,9 @@ ENDEREÇO
 INFORMAÇÕES PESSOAIS
 1. Sexo
 2. Data de Nascimento
-3. 
+3. Idade
+4. E-mail
+5. 
 
 ### REGRAS DE NEGÓCIO
 (RN1)Validar CPF/RG
