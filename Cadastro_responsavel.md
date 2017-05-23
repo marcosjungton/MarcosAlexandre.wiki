@@ -1,7 +1,5 @@
-### NOME 
-Cadastro de responsável
 ### DESCRIÇÃO
-{descrição}
+Realizar o cadastro do responsável do aluno no sistema
 
 ### ATORES
 1. Secretaria
