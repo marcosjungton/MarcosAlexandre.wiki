@@ -40,4 +40,5 @@ ENDEREÇO
 
 
 ### REGRAS DE NEGÓCIO
-(RN1)(Regra de negócio 1)
+(RN1)(Validar Nome)
+* Sistema não deve permitir cadastro de professor com CPF ou RG já existente
