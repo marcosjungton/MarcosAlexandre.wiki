@@ -16,7 +16,7 @@ Efetuar cadastro de disciplina no sistema
 2. Sistema exibe as disciplinas já cadastradas
 3. Usuário seleciona a opção "Incluir"
 4. Sistema exibe em tela a Estrutura de Dados
-5. Usuário preenche todos os campos e clina em "Salvar"
+5. Usuário preenche todos os campos e clica em "Salvar"
 6. Sistema valida as informações de acordo com as regras: RN1
 7. Sistema exibe em tela "Disciplina cadastrada!"
 
