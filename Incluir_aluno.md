@@ -9,7 +9,7 @@ Efetuar a enturmação do aluno em uma turma
 1. {pre condição 1}
 
 ### FLUXO PRINCIPAL
-1. [Cadastrar Aluno](Cadastrar_Aluno)
+1. [Cadastrar Aluno](Cadastro_aluno)
 
 
 ### FLUXOS ALTERNATIVOS
