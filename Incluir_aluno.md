@@ -33,8 +33,8 @@ Efetuar a enturmação do aluno em uma turma
 
 ### ESTRUTURA DE DADOS
 ENTURMAÇÃO
-1. TURMA
-2. ALUNO
+1. [TURMA](Cadastro_turma)
+2. [ALUNO](Cadastro_aluno)
 3. DATA
 4. FUNCIONÁRIO
 
