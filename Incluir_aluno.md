@@ -17,25 +17,32 @@ Efetuar a enturmação do aluno em uma turma
 5. Usuário seleciona a consulta de alunos
 6. Sistema exibe tela de alunos daquele curso
 7. Usuário seleciona o(s) aluno(s) a serem enturmados e clica em confirmar
-8. Sistema fecha a tela de consulta de alunos
-9. Sistema atualiza a tela de enturmação
-10. 
+8. Sistema verifica a capacidade de alunos de acordo com a RN2 e as dependências de acordo com a RN3
+9. Sistema fecha a tela de consulta de alunos
+10. Sistema exibe mensagem "Aluno Enturmado!"
+11. Sistema atualiza a tela de enturmação
+12. Sistema o total de alunos na turma
 
 
 ### FLUXOS ALTERNATIVOS
 **(Turma completa)
-1. {passo 1}
-2. {passo 2}
-3. {passo 3}
+1. Sistema exibe mensagem "Turma cheia"
+2. Usuário seleciona outra turma, ou cancela a operação
+
+
 
 ### ESTRUTURA DE DADOS
-**(Estrutura 1)
-1. {campo 1}
-2. {campo 2}
-3. {campo 3}
+ENTURMAÇÃO
+1. TURMA
+2. ALUNO
+3. DATA
+4. FUNCIONÁRIO
+
 
 ### REGRAS DE NEGÓCIO
 (RN1)Turmas atuais
--Sistema mostra apenas as turmas do ano letivo atual
+- Sistema mostra apenas as turmas do ano letivo atual
 (RN2)Limite de alunos
-- Sistema não deve permitir enturmação de alunos se a turma já possuir capacidade máxima de acordo com [Limite](Cadastro_turmas)
+- Sistema não deve permitir enturmação de alunos se a turma já possuir capacidade máxima de acordo com [Limite](Cadastro_turma)
+(RN3) Dependência Financeira
+- Sistema Sistema não deve permitir enturmação de alunos com débito financeiro
