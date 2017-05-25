@@ -30,6 +30,7 @@ Efetuar cadastro de turmas no sistema
 3. Turno
 4. Curso
 5. Ano letivo
+6. Lotação Máxima*
 
  Curso
 1. Nome
