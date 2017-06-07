@@ -21,7 +21,7 @@ Transferir o aluno de uma turma para outra
 
 ### FLUXOS ALTERNATIVOS
 **(Turma completa)
-1. Usuário cancela a transferência ou seleciona outra turma
+1. Usuário [cancela a transferência](Cancelar_enturmacao) ou seleciona outra turma
 2. Sistema verifica a regra RN1 e finaliza o processo
 
 ### ESTRUTURA DE DADOS
