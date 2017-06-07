@@ -33,4 +33,4 @@ Usuário acessa uma tabela com as notas e suas respectivas disciplinas
 3. TURNO
 
 ### REGRAS DE NEGÓCIO
-(RN1)(Regra de negócio 1)
+(RN1)(Não possui)
