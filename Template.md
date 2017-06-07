@@ -1,5 +1,3 @@
-### NOME 
-{nome}
 ### DESCRIÇÃO
 {descrição}
 
