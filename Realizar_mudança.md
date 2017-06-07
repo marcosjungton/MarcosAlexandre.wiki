@@ -16,7 +16,7 @@ Transferir o aluno de uma turma para outra
 4. Usuário confirma a seleção
 5. Sistema exibe a lista de turmas 
 6. Usuário seleciona a turma para qual o aluno será transferido
-7. Sistema verifica a turma de acordo com as regras RN1 e RN2
+7. Sistema verifica a turma de acordo com as regras RN1
 8. Sistema finaliza o processo
 
 ### FLUXOS ALTERNATIVOS
